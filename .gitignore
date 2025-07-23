@@ -14,3 +14,5 @@ products/*/configuration/output/*
 .DS_Store
 .vscode/
 .environment/
+
+.automate
