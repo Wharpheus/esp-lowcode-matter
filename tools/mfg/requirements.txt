@@ -29,7 +29,7 @@ esp-rainmaker-cli  == 1.2.0
 openpyxl           ==3.1.3
 pandas             ==2.2.2
 lark               == 1.2.2
-protobuf           == 5.28.3
+protobuf           == 7.34.0rc1
 coloredlogs        == 15.0.1
 esp_idf_nvs_partition_gen==0.1.6
 esp-secure-cert-tool==1.0.1
