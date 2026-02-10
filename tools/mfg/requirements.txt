@@ -4,7 +4,7 @@ cairosvg           == 2.7.1
 certifi            == 2022.12.7
 cffi               == 1.15.0
 charset-normalizer == 3.1.0
-cryptography       == 36.0.0
+cryptography       == 46.0.5
 ecdsa              == 0.18.0
 esptool            == 4.8
 idna               == 3.4
